@@ -6,7 +6,7 @@
 | Project name | Khmer Intelligent Identity Resolution Platform (K-ID) |
 | Team repository URL | https://github.com/SokhomPanha/team9-cloud-computing.git |
 | Lab session date | 15/12/2026 |
-| Members present | Yi Monirom and Thou laiheng |
+| Members present | Yi Monirom Thou laiheng  Sokhom Panha Soth Pichpanha Prave Vinuth | 
 | Report written by | Soth Pichpanha |
 
 ## 1. Our app and where Lambda fits

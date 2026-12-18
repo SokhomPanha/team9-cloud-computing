@@ -4,7 +4,7 @@
 |---|---|
 | Team | Team 9 |
 | Project name | Khmer Intelligent Identity Resolution Platform (K-ID) |
-| Team repository URL | [Add repository URL] |
+| Team repository URL | https://github.com/SokhomPanha/team9-cloud-computing.git |
 | Period covered | Week 12 proposal to end of Week 13, [add dates] |
 | Report written by | Soth Pichpanha |
 | Overall status | At risk |
