@@ -28,7 +28,7 @@ K-ID helps authorized staff manage identity records whose Khmer and Latin names 
 
 ## 3. Architecture
 
-[Explore the architecture in Archboard](https://archboard.rathpisey.site/share/18DszjStPSqWYBKYQA-Xfw)
+[Explore the architecture in Archboard](https://archboard.rathpisey.site/share/jrf6smXz8JLZVCGLs9myVA)
 
 ![Architecture diagram](../architecture/architecture.svg)
 
